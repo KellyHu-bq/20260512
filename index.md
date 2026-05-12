@@ -9,3 +9,16 @@
 -changes ->staged changes
 
 ### 填寫commit 訊息，紀錄變更 git commit -m "你新增的功能敘述"
+
+## chrome debug extension
+
+- Pesticide
+- Dimensions
+
+## chrome devtool
+
+- Elements Tab
+- 選取元素 -元素新增 css attribute
+- 元素編輯 css attribute
+- Elements > computed 查看盒模型
+- toggle device tool bar
